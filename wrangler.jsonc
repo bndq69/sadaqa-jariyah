@@ -1,0 +1,48 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sadaqa-jariyah",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": [
+      "/api/*",
+      "/media/*",
+      "/sitemap.xml",
+      "/robots.txt",
+      "/llms.txt",
+      "/sw.js",
+      "/",
+      "/demo",
+      "/demo/*",
+      "/studio",
+      "/admin",
+      "/admin/*",
+      "/privacy",
+      "/terms",
+      "/*/dashboard",
+      "/*/dashboard/*"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sadaqa-jariyah-db",
+      "database_id": "a91c95a8-3610-41d4-aadc-503df9c8e00f",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "PUBLIC_SITE_URL": "https://sadaqa-jariyah.islam-apps.workers.dev",
+    "PUBLIC_SUPPORT_WHATSAPP": "201069160401",
+    "AUDIO_ENABLED": "true"
+  }
+}

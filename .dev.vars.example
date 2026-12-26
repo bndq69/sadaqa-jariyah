@@ -1,0 +1,19 @@
+# Copy to `.dev.vars` for local Wrangler development (NEVER commit `.dev.vars`).
+# In production, set these using `wrangler secret put <KEY>`.
+
+# Random 32+ byte secret used to sign HttpOnly HMAC session cookies
+SESSION_SECRET=replace-with-long-random-secret
+
+# Owner password for `/admin` route (or hashed value depending on auth helper)
+ADMIN_PASSWORD=replace-with-strong-admin-password
+
+# Optional: Cloudflare Turnstile secret for guestbook / signup anti-spam
+# TURNSTILE_SECRET_KEY=
+
+# Optional: Web Push (VAPID) keys (already wired in worker/routes/push.ts)
+# VAPID_SUBJECT=mailto:you@example.com
+# VAPID_PUBLIC_KEY=
+# VAPID_PRIVATE_KEY=
+
+# Optional: Owner WhatsApp contact (international digits without +, e.g. 201XXXXXXXXX)
+# PUBLIC_SUPPORT_WHATSAPP=
